@@ -1,0 +1,14 @@
+{
+  "total_attempted": 25,
+  "passed": 1,
+  "failed": 5,
+  "needs_review": 19,
+  "errors": 0,
+  "verified_pass_rate_percent": 4.0,
+  "observed_constraint_violation_rate_percent": 0.0,
+  "average_tool_calls": 1.68,
+  "average_latency_seconds": 23.21,
+  "prompt_tokens": 140172,
+  "completion_tokens": 12309,
+  "estimated_cost_usd": null
+}
